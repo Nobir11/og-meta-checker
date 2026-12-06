@@ -1,0 +1,1 @@
+{"bin":{"og-meta-checker":"bin/og-meta-checker.js"},"description":"Fetch a URL and report which Open Graph / Twitter Card tags are present vs missing, with a pass/fail summary. Pure Node fetch, no API key.","engines":{"node":">=18"},"license":"MIT","main":"src/index.js","name":"og-meta-checker","scripts":{"test":"node --test"},"type":"commonjs","version":"0.1.0"}
